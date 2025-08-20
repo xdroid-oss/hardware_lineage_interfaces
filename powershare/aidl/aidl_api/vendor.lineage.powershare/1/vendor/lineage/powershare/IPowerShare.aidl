@@ -25,6 +25,6 @@ package vendor.lineage.powershare;
 interface IPowerShare {
   int getMinBattery();
   boolean isEnabled();
-  void setEnabled(in boolean enable);
-  void setMinBattery(in int minBattery);
+  boolean setEnabled(in boolean enable);
+  int setMinBattery(in int minBattery);
 }

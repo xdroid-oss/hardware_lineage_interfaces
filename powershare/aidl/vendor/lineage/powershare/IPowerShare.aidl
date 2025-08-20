@@ -14,8 +14,8 @@ interface IPowerShare {
     boolean isEnabled();
 
     // Enables or disables PowerShare.
-    void setEnabled(in boolean enable);
+    boolean setEnabled(in boolean enable);
 
     // Sets the minimum battery level percentage required for PowerShare to function.
-    void setMinBattery(in int minBattery);
+    int setMinBattery(in int minBattery);
 }

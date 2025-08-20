@@ -15,11 +15,9 @@ namespace powershare {
 class PowerShare : public BnPowerShare {
   public:
     ndk::ScopedAStatus isEnabled(bool* _aidl_return) override;
-    ndk::ScopedAStatus setEnabled(bool enable) override;
-
-    // Unused stubs
+    ndk::ScopedAStatus setEnabled(bool enable, bool* _aidl_return) override;
     ndk::ScopedAStatus getMinBattery(int32_t* _aidl_return) override;
-    ndk::ScopedAStatus setMinBattery(int32_t minBattery) override;
+    ndk::ScopedAStatus setMinBattery(int32_t in_minBattery, int32_t* _aidl_return) override;
 };
 
 }  // namespace powershare

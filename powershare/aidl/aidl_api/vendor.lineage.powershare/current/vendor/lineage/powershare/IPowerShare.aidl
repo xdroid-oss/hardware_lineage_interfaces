@@ -1,7 +1,7 @@
-//
-// SPDX-FileCopyrightText: 2025 The LineageOS Project
-// SPDX-License-Identifier: Apache-2.0
-//
+/*
+ * SPDX-FileCopyrightText: 2025 The LineageOS Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
 ///////////////////////////////////////////////////////////////////////////////
 // THIS FILE IS IMMUTABLE. DO NOT EDIT IN ANY CASE.                          //
 ///////////////////////////////////////////////////////////////////////////////
@@ -25,6 +25,6 @@ package vendor.lineage.powershare;
 interface IPowerShare {
   int getMinBattery();
   boolean isEnabled();
-  void setEnabled(in boolean enable);
-  void setMinBattery(in int minBattery);
+  boolean setEnabled(in boolean enable);
+  int setMinBattery(in int minBattery);
 }
