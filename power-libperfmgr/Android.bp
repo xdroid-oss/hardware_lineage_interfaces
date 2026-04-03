@@ -40,9 +40,11 @@ cc_binary {
         "libfmq",
     ],
     static_libs: [
+        "libaconfig_storage_read_api_cc",
         "libgmock",
         "libgtest",
         "libpixelstats",
+        "powerhal_flags-aconfig-cc",
     ],
     whole_static_libs: select(soong_config_variable("power_libperfmgr", "mode_extension_lib"), {
         any @ flag_val: [flag_val],
@@ -63,12 +65,14 @@ cc_binary {
         "aidl/PowerSessionManager.cpp",
         "aidl/SupportManager.cpp",
         "aidl/UClampVoter.cpp",
+        "aidl/SessionMetrics.cpp",
         "aidl/SessionRecords.cpp",
         "aidl/SessionChannel.cpp",
         "aidl/SessionTaskMap.cpp",
         "aidl/SessionValueEntry.cpp",
         "aidl/TaskRampupMultNode.cpp",
         "aidl/utils/ThermalStateListener.cpp",
+        "aidl/utils/TgidTypeChecker.cpp",
     ],
     cpp_std: "gnu++20",
 }
